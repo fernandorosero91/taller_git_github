@@ -6,13 +6,26 @@
     <title>El Jaguar - Felino de América</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="styles.css">
+
 </head>
+
+
 
 <body>
 
+
     <header>
-        <h1>El Jaguar</h1>
-        <p>El felino más grande de América</p>
+        <div class="header-content">
+            <div class="header-text">
+                <h1>El Jaguar</h1>
+                <p>El felino más grande de América</p>
+            </div>
+            <div class="header-buttons">
+                <button onclick="toggleTheme()">Cambiar tema</button>
+                <button onclick="mostrarInfo()">Dato curioso</button>
+            </div>
+        </div>
+        <script src="script.js"></script>
     </header>
 
     <main>
@@ -26,7 +39,21 @@
             <h2>Descripción</h2>
             <p>
                 El jaguar (Panthera onca) es el felino más grande del continente americano
-                y un depredador fundamental para el equilibrio ecológico.
+                y un depredador fundamental para el equilibrio ecológico. Este majestuoso animal
+                es conocido por su pelaje amarillo dorado con rosetas negras características que
+                le proporcionan un camuflaje perfecto en la selva.
+            </p>
+            <p>
+                A diferencia de otros grandes felinos, el jaguar tiene una mordida excepcionalmente
+                poderosa, capaz de perforar caparazones de tortugas y cráneos de sus presas. Es un
+                excelente nadador y no teme al agua, a menudo cazando peces, caimanes y capibaras
+                en ríos y lagos.
+            </p>
+            <p>
+                Los jaguares son animales solitarios y territoriales, con territorios que pueden
+                extenderse hasta 80 km². Son principalmente nocturnos y crepusculares, cazando
+                durante las horas de menor luz. Su papel como depredador tope es crucial para
+                mantener el equilibrio de los ecosistemas donde habitan.
             </p>
         </section>
 
@@ -49,15 +76,27 @@
 
     </main>
 
-    <button onclick="toggleTheme()">Cambiar tema</button>
-    <button onclick="mostrarInfo()">Dato curioso</button>
-    <script src="script.js"></script>
+
 
     <footer>
-        <p>Proyecto colaborativo con Git y GitHub</p>
+        <p>Proyecto colaborativo con Git y GitHub. Fernando Rosero - Felipe Narvaez - Yeraldin Araujo</p>
     </footer>
 
-
+    <!-- Modal personalizado -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header"></div>
+            <div class="modal-body">
+                <p>El jaguar es considerado especie casi amenazada.</p>
+                <p>Su nombre proviene del término indígena "yaguar" que significa "el que mata de un salto".</p>
+                <p>A diferencia de otros felinos, el jaguar no ruge como el león, sino que emite un sonido llamado "rugido de sierra" que se asemeja a una tos repetitiva.</p>
+                <p>Los jaguares melánicos (negros) no son una especie diferente, sino individuos con exceso de melanina. Si observas de cerca, aún puedes ver sus rosetas características.</p>
+            </div>
+            <div class="modal-footer">
+                <button class="modal-btn" onclick="cerrarModal()">Aceptar</button>
+            </div>
+        </div>
+    </div>
 
 </body>
 

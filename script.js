@@ -3,5 +3,9 @@ function toggleTheme() {
 }
 
 function mostrarInfo() {
-    alert("El jaguar es considerado especie casi amenazada.");
+    document.getElementById("modal").style.display = "flex";
+}
+
+function cerrarModal() {
+    document.getElementById("modal").style.display = "none";
 }

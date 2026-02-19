@@ -15,8 +15,25 @@ body {
 header {
     background: linear-gradient(135deg, #1f4037, #99f2c8);
     color: white;
-    text-align: center;
     padding: 40px 20px;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.header-text {
+    text-align: center;
+    flex: 1;
+}
+
+.header-buttons {
+    display: flex;
+    gap: 10px;
 }
 
 main {
@@ -52,6 +69,12 @@ button {
     cursor: pointer;
     background-color: #1f4037;
     color: white;
+    font-size: 14px;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #2d5f4f;
 }
 
 /* Modo oscuro */
@@ -69,4 +92,74 @@ button {
     header {
         padding: 25px 10px;
     }
+    
+    .header-content {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .header-buttons {
+        justify-content: center;
+    }
+}
+
+/* Modal personalizado */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-content {
+    background-color: #2d3748;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 500px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+}
+
+.modal-header {
+    background-color: #1a202c;
+    color: #e2e8f0;
+    padding: 15px 20px;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.modal-body {
+    padding: 30px 20px;
+    color: #e2e8f0;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.modal-footer {
+    padding: 20px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.modal-btn {
+    background-color: #90cdf4;
+    color: #1a202c;
+    padding: 10px 30px;
+    border: 2px solid #4299e1;
+    border-radius: 25px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.modal-btn:hover {
+    background-color: #63b3ed;
+    transform: scale(1.05);
 }
